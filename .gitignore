@@ -1,0 +1,7 @@
+venv/
+memlearn.db
+chroma_db/
+docs/
+__pycache__/
+*.pyc
+.env
